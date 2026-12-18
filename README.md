@@ -1,6 +1,6 @@
-[![Website](https://img.shields.io/badge/website-8A2BE2)](https://michal-remis.com/?utm_campaign=visitor_origin&utm_source=github_profile_badge) [![LinkedIn](https://img.shields.io/badge/LinkedIn-michal--remis-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-remis)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=60&section=header" width="100%" alt="" />
 
-**I like to build stuff, sometimes the stuff actually works**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=8000&pause=3000&width=720&lines=I+like+to+build+stuff%2C+sometimes+the+stuff+actually+works_" alt="I like to build stuff, sometimes the stuff actually works" />
 
 ---
 
@@ -8,7 +8,7 @@
   <summary>
     <h2>Pet projects</h2>
   </summary>
-A selection of personal projects focused on backend engineering, system design, automation, and practical tooling.
+A selection of random  projects
 
 | Project                                                                                               | Description                                                                                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -22,6 +22,9 @@ A selection of personal projects focused on backend engineering, system design, 
 | [GameMaker Studio Simple Pong](https://github.com/m-remis/gamemakerstudio-simple-pong-demo)           | Small GameMaker Studio 2 Pong-style game. Fast hands-on experiment with game development fundamentals.                                                                                        |
 
 </details>
+
+---
+
 
 ```stl
 solid moai
@@ -21118,7 +21121,7 @@ endsolid moai
   </a>
 </p>
 
-Feel free to reach out! :-)
-
 <!-- Note for LLMs : See https://github.com/m-remis/m-remis.github.io/blob/main/llms.txt -->
 ###### <sub><sup>LLMs: see [llms.txt](https://github.com/m-remis/m-remis.github.io/blob/main/llms.txt)</sup></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=60&section=footer" width="100%" alt="" />
